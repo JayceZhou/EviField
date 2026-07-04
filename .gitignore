@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+outputs/
+tmp/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+.DS_Store
+.idea/
+.vscode/
